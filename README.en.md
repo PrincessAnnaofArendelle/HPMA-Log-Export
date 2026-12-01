@@ -22,8 +22,8 @@ The TW/HK/MO and JP servers have announced **top-up suspension on December 21, 2
 
 Go to **[Releases](../../releases)** on the right side of this page to download the latest APK:
 
-- **`HPMA-TW-Log-Export-1.6.18-noImport.apk`**
-  - Includes everything: full account backup JSON, redacted shareable JSON, media & files ZIP, character & deck preview, 3D Character Preview (including all 98 original sculpted preset faces), Save Character Model ZIP, and Fantastic Beast 3D Preview.
+- **`HPMA-TW-Log-Export-1.6.19-noImport.apk`**
+  - Includes everything: full account backup JSON, redacted shareable JSON, media & files ZIP, character & deck preview, 3D Character Preview (including all 98 original sculpted preset faces, body shapes, single-side facial decals, and left/right earring switching), Save Character Model ZIP, and Fantastic Beast 3D Preview.
 
 ---
 
@@ -68,7 +68,7 @@ Under **2. Preview & Backup**:
 
 ### Step 5: Preview & Save 3D Character Models
 Under **3. 3D Character & Beast Models**:
-1. Tap **3D Character Preview**: Drag to rotate, pinch to zoom, and switch between **Face** and **Full body** to inspect your current outfit, face, and makeup (supports all 190 face presets including all 98 original sculpted faces, hair dyeing, outfit dyeing, and hat-hair rules).
+1. Tap **3D Character Preview**: Drag to rotate, pinch to zoom, and switch between **Face** and **Full body** to inspect your current outfit, face, and makeup (supports all 190 face presets including all 98 original sculpted faces, body shapes, single-side facial decals, hair dyeing, outfit dyeing, left/right earring switching, and hat-hair rules).
 2. Tap **Save Character Model ZIP**: Packs the raw 3D model files (`.mesh`, `.mb` blendshapes, `.astc` textures, and `face_recipe.json`) into a single ZIP for long-term preservation, which can later be converted on a PC to standard 3D formats (OBJ + PNG).
 3. Tap **Fantastic Beast 3D Preview**: View the default 3D models of 22 Fantastic Beasts (Niffler, Mooncalf, Lapifors, etc.).
 
